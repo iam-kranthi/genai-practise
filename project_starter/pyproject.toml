@@ -1,0 +1,7 @@
+[project]
+name = "genai-practice"
+version = "0.1.0"
+description = "Starter Python project scaffold kept separate from the GenAI example sequence."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []

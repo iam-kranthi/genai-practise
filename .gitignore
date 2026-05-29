@@ -1,0 +1,66 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.crt
+*.p12
+
+# Python virtual environments
+venv/
+.venv/
+env/
+.python-version
+
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+pip-wheel-metadata/
+
+# Local databases, vector stores, and model artifacts
+chroma/
+chroma_db/
+.chroma/
+chroma_langchain_db/
+chromadb/
+*.sqlite
+*.sqlite3
+*.db
+
+# Local Hugging Face cache if created inside the project
+.cache/
+.huggingface/
+models/
+
+# Logs and local app output
+*.log
+logs/
+.streamlit/secrets.toml
+.streamlit/config.toml
+*.pid
+tmp/
+temp/
+
+# Generated local exports
+genai_practice_all_code_only*.pdf
+*.sqlite-journal
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

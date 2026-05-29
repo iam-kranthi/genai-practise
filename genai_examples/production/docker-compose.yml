@@ -1,0 +1,37 @@
+services:
+  product-diagnosis-api:
+    build:
+      context: ../..
+      dockerfile: genai_examples/production/Dockerfile
+
+    container_name: product-diagnosis-api
+
+    ports:
+      - "8000:8000"
+
+    env_file:
+      - ../../.env
+
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    container_name: redis-server
+    ports:
+      - "6379:6379"
+
+nginx:
+
+    image: nginx:latest
+
+    container_name: nginx-server
+
+    ports:
+      - "80:80"
+
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+
+    depends_on:
+      - product-diagnosis-api
